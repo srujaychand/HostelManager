@@ -1,0 +1,202 @@
+/* General */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f4f6f9;
+  color: #333;
+}
+
+h1, h2, h3, h4 {
+  margin: 10px 0;
+}
+
+/* Navbar */
+.navbar {
+  background: #004080;
+  color: white;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.navbar h1 {
+  margin: 0;
+  font-size: 20px;
+  text-align: center;
+}
+
+/* top actions row */
+.nav-actions {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 4px;
+}
+
+.nav-actions button {
+  padding: 8px 12px;
+  border: none;
+  background: #007bff;
+  color: white;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.security {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-top: 6px;
+}
+
+.security input[type="password"] {
+  padding: 6px 8px;
+  border-radius: 5px;
+  border: none;
+  width: 160px;
+}
+
+.security button {
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  border: none;
+  background: #007bff;
+  color: white;
+}
+
+.security button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.muted { color: #dbe7ff; font-size: 13px; }
+
+/* Sections */
+.section {
+  padding: 18px;
+}
+
+.hidden { display: none !important; }
+
+/* Form Styling */
+form {
+  max-width: 420px;
+  margin: 10px auto;
+  background: white;
+  padding: 14px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.12);
+}
+
+form label { display: block; font-weight: bold; margin-top: 8px; }
+form input, form select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 6px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+.form-row { display:flex; gap:8px; margin-top:12px; }
+button.secondary { background:#6c757d; }
+button.secondary:hover { background:#5a6268; }
+
+form button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background: #007bff;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+/* Room Cards */
+#roomsContainer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+}
+
+.room-card {
+  background: white;
+  padding: 12px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.12);
+  width: 240px;
+}
+
+.room-card h4 { margin:0 0 6px; color:#004080; }
+.room-card p { margin:6px 0; color:#333; }
+
+.room-card .card-actions { display:flex; gap:8px; flex-wrap:wrap; margin-top:8px; }
+.room-card button {
+  padding:6px 8px;
+  border-radius:6px;
+  border:none;
+  cursor:pointer;
+  background:#007bff;
+  color:white;
+}
+.room-card .editRoomBtn { background:#17a2b8; }
+.room-card .deleteRoomBtn { background:#dc3545; }
+.room-card button:active { transform: translateY(1px); }
+
+/* Modal */
+.modal {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.6);
+  display: flex; align-items:center; justify-content:center;
+  z-index: 999;
+}
+.modal-content {
+  background: white;
+  padding: 14px;
+  border-radius: 8px;
+  width: 92%;
+  max-width: 520px;
+  max-height: 86vh;
+  overflow-y: auto;
+  position: relative;
+}
+.close { position:absolute; top:10px; right:12px; font-size:22px; cursor:pointer; color:#555; }
+.close:hover { color:#c00; }
+
+/* Beds */
+.bed-card { border:1px solid #e0e6ef; margin:10px 0; padding:10px; border-radius:6px; background:#fbfdff; }
+.bed-card strong { color:#004080; }
+.bed-card input { width:48%; margin:6px 1%; padding:8px; border-radius:6px; border:1px solid #ccc; }
+.bed-card button { padding:7px 10px; border-radius:6px; border:none; background:#28a745; color:white; cursor:pointer; margin-top:6px; }
+.bed-card button:hover { background:#1e7e34; }
+
+/* Filters */
+.filters { display:flex; gap:8px; justify-content:center; margin-bottom:12px; flex-wrap:wrap; }
+.filters input, .filters select { padding:8px; border-radius:6px; border:1px solid #ccc; }
+
+/* People Info */
+#peopleContainer { display:flex; flex-direction:column; gap:10px; max-width:720px; margin:auto;}
+.person-card { background:white; padding:12px; border-radius:8px; box-shadow:0 2px 5px rgba(0,0,0,0.12); }
+.person-card strong { color:#004080; }
+
+/* Config list */
+#configList { display:flex; flex-direction:column; gap:8px; max-width:800px; margin:auto; }
+.config-row { background:white; padding:10px; border-radius:8px; display:flex; justify-content:space-between; align-items:center; box-shadow:0 2px 5px rgba(0,0,0,0.08); }
+.config-row .meta { font-size:14px; }
+.config-row button { padding:6px 8px; border-radius:6px; border:none; cursor:pointer; background:#17a2b8; color:white; }
+
+/* small screen adjustments */
+@media (max-width:520px){
+  .nav-actions, .security { flex-direction: column; align-items:center; gap:6px; }
+  .room-card { width: 92%; }
+  .modal-content { width: 96%; }
+  form { width: 92%; }
+}
